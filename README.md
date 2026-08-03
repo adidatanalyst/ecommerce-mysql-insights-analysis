@@ -9,7 +9,6 @@ To ensure high data integrity, Python was deployed for initial exploratory data 
 * **Programming & Scripting:** Python (Pandas, NumPy)
 * **Database Management System:** MySQL
 * Interface Tool:** MySQL Workbench
-* **Reporting Environment:** Microsoft Excel
 
 ## 🐍 Phase 1: Exploratory Data Analysis (Python)
 Before database ingestion, a Python script was used to inspect data structures, handle missing records, and verify field data types:
